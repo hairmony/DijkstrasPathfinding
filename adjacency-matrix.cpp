@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
 
-int main()
+int main2()
 {
 	// n is the number of vertices
 	// m is the number of edges
